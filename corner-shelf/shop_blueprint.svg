@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 960" width="1500" height="960" style="font-family:'Liberation Sans', Arial, sans-serif;">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1500" height="960" fill="#f8fafc"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1460" height="74" rx="10" fill="#0f172a"/>
+  <text x="45" y="50" font-size="22" font-weight="bold" fill="#ffffff">FINAL HYBRID CORNER UNIT — DIMENSIONED ELEVATIONS &amp; JOINERY</text>
+  <text x="45" y="74" font-size="13" fill="#94a3b8">32.0" W × 16.5" D Open Divider-Free Lower Cabinet + 2× 32.0" W × 10.0" D Floating Walnut Shelves + Magnetic Slat Cable Spine</text>
+
+  <!-- ========================================================= -->
+  <!-- PANEL 1: FRONT ELEVATION (Scale: 1" = 5.5 px)             -->
+  <!-- ========================================================= -->
+  <g transform="translate(20, 110)">
+    <rect x="0" y="0" width="680" height="828" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="680" height="36" rx="10" fill="#e2e8f0"/>
+    <rect x="0" y="24" width="680" height="12" fill="#e2e8f0"/>
+    <text x="20" y="24" font-size="14" font-weight="bold" fill="#0f172a">1. FRONT ELEVATION ON 41.0" CHAMFERED WALL</text>
+
+    <!-- 41" Wall Backdrop: center x=350, width=41*8=328px (x=186..514), floor y=755 (Scale: 1" = 8 px!) -->
+    <rect x="186" y="110" width="328" height="645" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <!-- Baseboard 4.25" = 34px -->
+    <rect x="186" y="721" width="328" height="34" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+    <line x1="140" y1="755" x2="560" y2="755" stroke="#1e293b" stroke-width="3"/>
+
+    <!-- 41.0" Wall Width Dimension -->
+    <line x1="186" y1="84" x2="514" y2="84" stroke="#0f172a" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <rect x="295" y="73" width="110" height="22" rx="4" fill="#0f172a"/>
+    <text x="350" y="88" font-size="11.5" font-weight="bold" fill="#ffffff" text-anchor="middle">41.00" WALL</text>
+
+    <!-- 4.50" Left & Right Margins (36px each -> Unit spans x=222..478 = 256px = 32.00") -->
+    <line x1="186" y1="780" x2="222" y2="780" stroke="#16a34a" stroke-width="2"/>
+    <text x="204" y="796" font-size="10.5" font-weight="bold" fill="#15803d" text-anchor="middle">4.5"</text>
+    <line x1="478" y1="780" x2="514" y2="780" stroke="#16a34a" stroke-width="2"/>
+    <text x="496" y="796" font-size="10.5" font-weight="bold" fill="#15803d" text-anchor="middle">4.5"</text>
+    <line x1="222" y1="780" x2="478" y2="780" stroke="#0f172a" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <text x="350" y="814" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">32.00" UNIFIED WIDTH (Cabinet &amp; Shelves Match!)</text>
+
+    <!-- 16.00" Vertical Slat Spine (128px wide: x=286..414) -->
+    <!-- Segment 1 (Inside Cabinet: Z=4..26" -> y=547..723), Seg 2 (Z=28..39" -> y=443..531), Seg 3 (Z=41..54" -> y=323..427) -->
+    <g>
+      <rect x="286" y="323" width="128" height="400" fill="#fde68a" stroke="#b45309" stroke-width="1"/>
+      <g fill="#543217">
+        <rect x="286" y="323" width="8" height="400"/><rect x="301" y="323" width="8" height="400"/>
+        <rect x="316" y="323" width="8" height="400"/><rect x="331" y="323" width="8" height="400"/>
+        <rect x="346" y="323" width="8" height="400"/><rect x="361" y="323" width="8" height="400"/>
+        <rect x="376" y="323" width="8" height="400"/><rect x="391" y="323" width="8" height="400"/>
+        <rect x="406" y="323" width="8" height="400"/>
+      </g>
+    </g>
+
+    <!-- LOWER OPEN CABINET (Z=0..28" -> y=531..755) -->
+    <!-- Recessed Plinth: 2.5" = 20px (y=735..755), inset 1.5"=12px -> x=234..466 -->
+    <rect x="234" y="735" width="232" height="20" fill="#3d220e" stroke="#1e0f05" stroke-width="1.5"/>
+    <!-- Bottom Slab: 1.5" = 12px (y=723..735, x=222..478) -->
+    <rect x="222" y="723" width="256" height="12" fill="#543217" stroke="#291507" stroke-width="1.5"/>
+    <!-- Left & Right 3/4" Birch Side Gables (6px thick, 22" = 176px tall: y=547..723) — NO CENTER DIVIDER! -->
+    <rect x="222" y="547" width="6" height="176" fill="#fef08a" stroke="#a16207" stroke-width="1.5"/>
+    <rect x="472" y="547" width="6" height="176" fill="#fef08a" stroke="#a16207" stroke-width="1.5"/>
+    <!-- Concealed Upper-Rear Anti-Racking Cleats (dashed hint) -->
+    <rect x="228" y="547" width="58" height="28" fill="#fde047" fill-opacity="0.55" stroke="#ca8a04" stroke-width="1" stroke-dasharray="3,2"/>
+    <rect x="414" y="547" width="58" height="28" fill="#fde047" fill-opacity="0.55" stroke="#ca8a04" stroke-width="1" stroke-dasharray="3,2"/>
+
+    <!-- Corsair PC Tower (9"x18.35" -> 72x147px) + Felt Basket (13"x9.5" -> 104x76px) -->
+    <rect x="236" y="576" width="72" height="147" rx="3" fill="#1e293b" stroke="#0f172a" stroke-width="1.5"/>
+    <text x="272" y="648" font-size="10.5" font-weight="bold" fill="#38bdf8" text-anchor="middle">CORSAIR PC</text>
+    <text x="272" y="663" font-size="9" fill="#cbd5e1" text-anchor="middle">(3.6" top gap)</text>
+
+    <rect x="354" y="647" width="104" height="76" rx="4" fill="#334155" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="406" y="689" font-size="10.5" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Felt Basket</text>
+
+    <!-- Cabinet 2.00" Torsion-Box Tech Deck (Z=26..28" -> y=531..547, x=222..478) -->
+    <rect x="222" y="531" width="256" height="16" fill="#543217" stroke="#291507" stroke-width="1.5"/>
+    <!-- Mini PC & Router on Tech Deck -->
+    <rect x="262" y="516" width="40" height="15" rx="2" fill="#1e293b"/>
+    <rect x="390" y="519" width="48" height="12" rx="2" fill="#f8fafc" stroke="#475569"/>
+    <line x1="396" y1="519" x2="396" y2="476" stroke="#475569" stroke-width="2.5"/>
+    <line x1="432" y1="519" x2="432" y2="476" stroke="#475569" stroke-width="2.5"/>
+
+    <!-- MIDDLE FLOATING SHELF (Z=39..41" -> y=427..443, x=222..478) -->
+    <rect x="222" y="427" width="256" height="16" fill="#543217" stroke="#291507" stroke-width="1.5"/>
+    <!-- Spiral Music Books + Bookends + Go Gopher -->
+    <rect x="256" y="383" width="6" height="44" fill="#6e4324"/>
+    <rect x="262" y="331" width="48" height="96" fill="#e2e8f0" stroke="#64748b"/>
+    <rect x="310" y="334" width="13" height="93" fill="#dc2626"/>
+    <rect x="323" y="383" width="6" height="44" fill="#6e4324"/>
+    <circle cx="395" cy="402" r="22" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="395" y="406" font-size="9" font-weight="bold" fill="#0f172a" text-anchor="middle">Gopher</text>
+
+    <!-- TOP FLOATING SHELF (Z=54..56" -> y=307..323, x=222..478) -->
+    <rect x="222" y="307" width="256" height="16" fill="#543217" stroke="#291507" stroke-width="1.5"/>
+    <!-- Hardcover Books -->
+    <rect x="260" y="263" width="6" height="44" fill="#6e4324"/>
+    <rect x="266" y="232" width="160" height="75" fill="#1e3a8a" stroke="#172554"/>
+    <text x="346" y="273" font-size="10.5" font-weight="bold" fill="#ffffff" text-anchor="middle">Knuth • LotR • Go Books</text>
+    <rect x="426" y="263" width="6" height="44" fill="#6e4324"/>
+
+    <!-- Vertical Elevation Callouts (Left & Right) -->
+    <g font-size="10.5" font-weight="bold" fill="#0f172a">
+      <line x1="125" y1="531" x2="125" y2="755" stroke="#0f172a" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+      <text x="118" y="642" text-anchor="end">28.0" Cabinet</text>
+      <text x="118" y="657" font-size="9.5" fill="#475569" text-anchor="end">(22.0" Clear Bay)</text>
+
+      <line x1="548" y1="443" x2="548" y2="531" stroke="#0284c7" stroke-width="1.5" marker-start="url(#arrBlue)" marker-end="url(#arrBlue)"/>
+      <text x="556" y="486" fill="#0369a1">11.0" Clear</text>
+      <text x="556" y="500" font-size="9.5" fill="#475569">(Tech &amp; Router)</text>
+
+      <line x1="548" y1="323" x2="548" y2="427" stroke="#0284c7" stroke-width="1.5" marker-start="url(#arrBlue)" marker-end="url(#arrBlue)"/>
+      <text x="556" y="374" fill="#0369a1">13.0" Clear</text>
+      <text x="556" y="388" font-size="9.5" fill="#475569">(Sheet Music)</text>
+
+      <text x="118" y="438" text-anchor="end">41.0" Mid Top</text>
+      <text x="118" y="318" text-anchor="end">56.0" Top Shelf</text>
+    </g>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- PANEL 2: SIDE DEPTH COMPARISON & SQUARE-GABLE GEOMETRY    -->
+  <!-- ========================================================= -->
+  <g transform="translate(720, 110)">
+    <rect x="0" y="0" width="760" height="405" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="760" height="36" rx="10" fill="#e2e8f0"/>
+    <rect x="0" y="24" width="760" height="12" fill="#e2e8f0"/>
+    <text x="20" y="24" font-size="14" font-weight="bold" fill="#0f172a">2. TOP-DOWN OVERLAY: SAME 32.0" WIDTH, DEEPER 16.5" CABINET</text>
+
+    <!-- Scale: 1" = 15 px -> 32.0" = 480 px (x=140..620), Wall at y=78 -->
+    <rect x="95" y="58" width="570" height="20" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+    <text x="380" y="72" font-size="11" font-weight="bold" fill="#475569" text-anchor="middle">41" CHAMFERED DRYWALL (Y = 0)</text>
+
+    <!-- Lower Cabinet Top/Bottom Slab: 32" W (480px) x 16.5" D (247.5px -> y=78..325.5), 3.25" clip (48.75px) -->
+    <polygon points="140,78 620,78 620,276.75 571.25,325.5 188.75,325.5 140,276.75" fill="#fed7aa" stroke="#7c2d12" stroke-width="2.5"/>
+    <text x="380" y="285" font-size="13" font-weight="bold" fill="#7c2d12" text-anchor="middle">LOWER CABINET: 32.00" W × 16.50" D (No Center Divider!)</text>
+    <text x="380" y="305" font-size="11" fill="#9a3412" text-anchor="middle">3.25" × 3.25" 45° front corner chamfers parallel standing desk</text>
+
+    <!-- Left & Right Square 90° 3/4" Birch Side Panels (0.75"=11.25px W, 13.25"=198.75px D -> y=78..276.75) -->
+    <rect x="140" y="78" width="12" height="198.75" fill="#facc15" stroke="#854d0e" stroke-width="2"/>
+    <rect x="608" y="78" width="12" height="198.75" fill="#facc15" stroke="#854d0e" stroke-width="2"/>
+    <text x="128" y="182" font-size="10.5" font-weight="bold" fill="#854d0e" text-anchor="end">Square 90° Birch</text>
+    <text x="128" y="196" font-size="10" fill="#a16207" text-anchor="end">Side (13.25" D)</text>
+
+    <!-- Upper Floating Shelves Overlay (dashed): 32" W (x=140..620) x 10.0" D (150px -> y=78..228), 2.0" clip (30px) -->
+    <polygon points="140,78 620,78 620,198 590,228 170,228 140,198" fill="#543217" fill-opacity="0.18" stroke="#3d220e" stroke-width="2" stroke-dasharray="7,4"/>
+    <text x="380" y="168" font-size="12.5" font-weight="bold" fill="#3d220e" text-anchor="middle">UPPER FLOATING SHELVES (2×): 32.00" W × 10.00" D</text>
+    <text x="380" y="186" font-size="10.5" fill="#543217" text-anchor="middle">(Dashed outline — exact same left &amp; right wall edges at X = 4.5" &amp; 36.5"!)</text>
+
+    <!-- 16.0" Slat Spine + 9.0" Cable Raceway + Recessed Magnets at back center (x=260..500, 1.5"=22.5px deep) -->
+    <rect x="260" y="78" width="52.5" height="12" fill="#facc15" stroke="#854d0e"/>
+    <rect x="447.5" y="78" width="52.5" height="12" fill="#facc15" stroke="#854d0e"/>
+    <!-- Recessed 1/2" Magnets centered behind outer slats (X=13.0" -> x=267.5, X=28.0" -> x=492.5) -->
+    <rect x="263.5" y="86.5" width="8" height="3.5" fill="#0284c7"/>
+    <rect x="488.5" y="86.5" width="8" height="3.5" fill="#0284c7"/>
+    <rect x="312.5" y="78" width="135" height="12" fill="#bae6fd" stroke="#0284c7"/>
+    <rect x="260" y="90" width="240" height="4" fill="#fef08a" stroke="#a16207"/>
+    <rect x="263.5" y="90" width="8" height="2" fill="#334155"/>
+    <rect x="488.5" y="90" width="8" height="2" fill="#334155"/>
+    <rect x="260" y="94" width="240" height="8" fill="#543217"/>
+    <text x="380" y="117" font-size="10" font-weight="bold" fill="#0369a1" text-anchor="middle">16.0" Slat Spine + 9.0" Raceway + Recessed 1/2" Magnets (Blue)</text>
+
+    <!-- Depth Dimensions on Right -->
+    <line x1="652" y1="78" x2="652" y2="228" stroke="#3d220e" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <text x="662" y="156" font-size="11" font-weight="bold" fill="#3d220e">10.0" Shelf</text>
+
+    <line x1="652" y1="228" x2="652" y2="325.5" stroke="#7c2d12" stroke-width="1.5" marker-end="url(#arr)"/>
+    <text x="662" y="282" font-size="11" font-weight="bold" fill="#7c2d12">16.5" Cab.</text>
+
+    <!-- Bottom tip bar -->
+    <rect x="30" y="346" width="700" height="44" rx="6" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+    <text x="380" y="373" font-size="11.5" font-weight="bold" fill="#166534" text-anchor="middle">✓ Clever Joinery Trick: 13.25" square Birch sides end right behind the 3.25" chamfer — ZERO angled table-saw rips!</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- PANEL 3: STRUCTURAL ENGINEERING WITHOUT A CENTER DIVIDER  -->
+  <!-- ========================================================= -->
+  <g transform="translate(720, 533)">
+    <rect x="0" y="0" width="760" height="405" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="760" height="36" rx="10" fill="#0f172a"/>
+    <rect x="0" y="24" width="760" height="12" fill="#0f172a"/>
+    <text x="20" y="24" font-size="14" font-weight="bold" fill="#ffffff">3. HOW THE 32" CABINET STAYS ROCK-SOLID WITH NO CENTER DIVIDER</text>
+
+    <g transform="translate(24, 54)">
+      <rect x="0" y="0" width="712" height="100" rx="8" fill="#fffbeb" stroke="#fde68a" stroke-width="1.5"/>
+      <text x="18" y="26" font-size="13.5" font-weight="bold" fill="#92400e">1. Twin-Beam 2.00" Torsion-Box Top Deck (Zero Span Sag)</text>
+      <text x="18" y="49" font-size="11.5" fill="#78350f">• Inside the 2.00"-thick Cabinet Top Slab are TWO full-span 1.00" × 1.50" laminated Birch beams (front &amp; mid)</text>
+      <text x="18" y="68" font-size="11.5" fill="#78350f">  glued between the 3/4" Walnut top skin and 1/4" bottom skin — creates an I-beam stiffer than solid 2" hardwood.</text>
+      <text x="18" y="87" font-size="11.5" fill="#78350f">• Includes a centered 4.0" × 2.1" rear cable drop slot so Mini PC, Router, and Corsair PC wires vanish together.</text>
+
+      <rect x="0" y="114" width="712" height="100" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+      <text x="18" y="140" font-size="13.5" font-weight="bold" fill="#1e40af">2. Concealed Upper-Rear Anti-Racking Wall Cleats (Zero Sideways Sway)</text>
+      <text x="18" y="163" font-size="11.5" fill="#1e3a8a">• Two 3/4" Birch cleats (7.25" W × 3.50" H) tuck right under the rear of the top deck on either side of the 16" spine.</text>
+      <text x="18" y="182" font-size="11.5" fill="#1e3a8a">• Pocket-screwed to the Birch side walls and anchored into wall studs — locks the open rectangle 100% rigid</text>
+      <text x="18" y="201" font-size="11.5" fill="#1e3a8a">  while keeping the lower back open behind your Corsair PC tower for maximum exhaust airflow.</text>
+
+      <rect x="0" y="228" width="712" height="106" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+      <text x="18" y="252" font-size="13.5" font-weight="bold" fill="#166534">3. Recessed 1/2" Neodymium Magnets (Aligned Behind Outer Slats #1 &amp; #9)</text>
+      <text x="18" y="273" font-size="11.2" fill="#14532d">• Counterbore 1/2" dia × 1/8" deep into the 3/4" Birch wall cleats for flush countersunk neodymium cup magnets.</text>
+      <text x="18" y="291" font-size="11.2" fill="#14532d">• Counterbore 1/2" dia × 1/16" deep into the back of the 1/4" Birch backer at X = 0.50" in from each edge (directly</text>
+      <text x="18" y="309" font-size="11.2" fill="#14532d">  behind outer 1" Walnut slats = 3/4" combined wood!) so the Forstner bit spur NEVER pokes through an open gap!</text>
+      <text x="18" y="326" font-size="10.8" font-weight="bold" fill="#15803d">• Modeled in FreeCAD group 02b_Recessed_Magnets (4 pairs per spine segment = 12 pairs total).</text>
+    </g>
+  </g>
+</svg>

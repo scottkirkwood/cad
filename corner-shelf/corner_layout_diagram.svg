@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 980" width="1500" height="980" style="background:#f8fafc; font-family:'Liberation Sans', Arial, sans-serif;">
+  <defs>
+    <linearGradient id="walnut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c4d2b"/>
+      <stop offset="100%" stop-color="#4e2e16"/>
+    </linearGradient>
+    <linearGradient id="birch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-3%" y="-3%" width="106%" height="108%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+  <!-- Solid Background Rect for Inkscape PNG Export -->
+  <rect x="0" y="0" width="1500" height="980" fill="#f8fafc"/>
+
+  <!-- Title Banner -->
+  <rect x="20" y="18" width="1460" height="72" rx="10" fill="#0f172a"/>
+  <text x="45" y="50" font-size="22" font-weight="bold" fill="#ffffff">41" CHAMFERED OFFICE CORNER — CLEARANCE GEOMETRY &amp; DESIGN OPTIONS</text>
+  <text x="45" y="73" font-size="13" fill="#94a3b8">Scale Plan View (Why Swinging Doors Pinched vs. 32" Custom Fit) + Side-by-Side Elevations Using Bambu Table Walnut &amp; Birch Offcuts</text>
+
+  <!-- ========================================================= -->
+  <!-- LEFT PANEL: TOP-DOWN PLAN VIEW (Scale: 1" = 7 px)         -->
+  <!-- ========================================================= -->
+  <g transform="translate(20, 108)">
+    <rect x="0" y="0" width="710" height="450" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardShadow)"/>
+    <rect x="0" y="0" width="710" height="36" rx="10" fill="#e2e8f0"/>
+    <rect x="0" y="24" width="710" height="12" fill="#e2e8f0"/>
+    <text x="20" y="24" font-size="14" font-weight="bold" fill="#0f172a">1. TOP-DOWN PLAN VIEW (41" Angled Back Wall + Desk &amp; Piano Pinch Zones)</text>
+
+    <!-- Drywall / Behind-Wall Poché -->
+    <polygon points="28,308 211.5,125 498.5,125 682,308 682,55 28,55" fill="#e2e8f0"/>
+
+    <!-- Room Walls (135 deg creases at x=211.5 and x=498.5, y=125) -->
+    <polyline points="28,308 211.5,125 498.5,125 682,308" fill="none" stroke="#1e293b" stroke-width="5" stroke-linejoin="round"/>
+    <text x="355" y="82" font-size="12" font-weight="bold" fill="#475569" text-anchor="middle">WALL CAVITY (45° CHAMFERED CORNER)</text>
+
+    <!-- 41" Back Wall Dimension -->
+    <line x1="211.5" y1="104" x2="498.5" y2="104" stroke="#0f172a" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <rect x="305" y="92" width="100" height="20" rx="4" fill="#0f172a"/>
+    <text x="355" y="106" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">41.0" WALL</text>
+
+    <!-- 135° angle callouts -->
+    <text x="195" y="116" font-size="11" font-weight="bold" fill="#64748b" text-anchor="end">135°</text>
+    <text x="515" y="116" font-size="11" font-weight="bold" fill="#64748b">135°</text>
+
+    <!-- OLD BOOKCASE GHOST + BLOCKED DOOR SWING (Red Dashed) -->
+    <rect x="232" y="127" width="246" height="95" fill="none" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <!-- Left & Right Hinged Door Swings (radius ~123 px) -->
+    <path d="M 355,222 A 123,123 0 0,1 232,345 L 232,222" fill="#fee2e2" fill-opacity="0.45" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>
+    <path d="M 355,222 A 123,123 0 0,0 478,345 L 478,222" fill="#fee2e2" fill-opacity="0.45" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>
+    <text x="355" y="315" font-size="11" font-weight="bold" fill="#b91c1c" text-anchor="middle">OLD HINGED DOORS</text>
+    <text x="355" y="329" font-size="10" fill="#b91c1c" text-anchor="middle">(Swing blocked by desk &amp; speaker!)</text>
+
+    <!-- STANDING DESK (Left Wall) -->
+    <!-- Back-right at (186.8, 149.7), depth 25" = 175px along (+0.707, +0.707) -> (310.5, 273.4) -->
+    <polygon points="45,291.5 186.8,149.7 310.5,273.4 168.7,415.2" fill="url(#walnut)" stroke="#291507" stroke-width="2" opacity="0.92"/>
+    <text x="175" y="285" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" transform="rotate(-45 175 285)">WALNUT STANDING DESK</text>
+    <text x="188" y="302" font-size="10" fill="#fed7aa" text-anchor="middle" transform="rotate(-45 188 302)">(Moves vertically 29"–46")</text>
+
+    <!-- SPEAKER STAND & KEYBOARD (Right Wall) -->
+    <circle cx="534" cy="194" r="27" fill="#1e293b" stroke="#0f172a" stroke-width="2" opacity="0.9"/>
+    <text x="534" y="192" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">SPEAKER</text>
+    <text x="534" y="203" font-size="8.5" fill="#cbd5e1" text-anchor="middle">STAND</text>
+
+    <polygon points="582,212 678,308 618,368 522,272" fill="#334155" stroke="#0f172a" stroke-width="2" opacity="0.92"/>
+    <text x="598" y="294" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" transform="rotate(45 598 294)">PIANO / KEYBOARD</text>
+
+    <!-- NEW 32" x 11.5" UNIT (Centered on 41" wall, 4.5" inset each side + 45° front corner clip) -->
+    <!-- Width = 32" = 224px -> x from 243 to 467; Depth = 11.5" = 80.5px -> y from 126 to 206.5; 2.5" (17.5px) chamfer -->
+    <polygon points="243,126 467,126 467,189 449.5,206.5 260.5,206.5 243,189" fill="#fde68a" stroke="#b45309" stroke-width="2.5"/>
+    <!-- Walnut front fascia strip -->
+    <polyline points="243,189 260.5,206.5 449.5,206.5 467,189" fill="none" stroke="#543217" stroke-width="5"/>
+    <text x="355" y="160" font-size="13" font-weight="bold" fill="#78350f" text-anchor="middle">NEW UNIT: 32" W × 11.5" D</text>
+    <text x="355" y="177" font-size="11" font-weight="bold" fill="#15803d" text-anchor="middle">Sliding / Open Front = Zero Swing!</text>
+    <text x="355" y="193" font-size="10" fill="#92400e" text-anchor="middle">45° clipped corners parallel desk edge</text>
+
+    <!-- 4.5" Side Margin Callouts -->
+    <line x1="211.5" y1="142" x2="243" y2="142" stroke="#16a34a" stroke-width="2"/>
+    <text x="227" y="158" font-size="10" font-weight="bold" fill="#15803d" text-anchor="middle">4.5"</text>
+    <line x1="467" y1="142" x2="498.5" y2="142" stroke="#16a34a" stroke-width="2"/>
+    <text x="483" y="158" font-size="10" font-weight="bold" fill="#15803d" text-anchor="middle">4.5"</text>
+
+    <!-- Optional Dog Bed Footprint in Front -->
+    <rect x="275" y="355" width="160" height="80" rx="14" fill="#cbd5e1" fill-opacity="0.45" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,3"/>
+    <text x="355" y="393" font-size="11" font-weight="bold" fill="#475569" text-anchor="middle">DOG BED</text>
+    <text x="355" y="408" font-size="10" fill="#64748b" text-anchor="middle">(Underneath in Opt B/C, or in front in Opt A)</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- RIGHT PANEL: LEFTOVER BAMBU WOOD & KEY SPECS              -->
+  <!-- ========================================================= -->
+  <g transform="translate(750, 108)">
+    <rect x="0" y="0" width="730" height="450" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardShadow)"/>
+    <rect x="0" y="0" width="730" height="36" rx="10" fill="#e2e8f0"/>
+    <rect x="0" y="24" width="730" height="12" fill="#e2e8f0"/>
+    <text x="20" y="24" font-size="14" font-weight="bold" fill="#0f172a">2. WHY THIS FITS YOUR ROOM &amp; BAMBU TABLE LEFTOVERS</text>
+
+    <!-- Bullet cards -->
+    <g transform="translate(24, 54)">
+      <rect x="0" y="0" width="682" height="84" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+      <text x="18" y="26" font-size="14" font-weight="bold" fill="#166534">✓ Solves the Pinch Point Completely</text>
+      <text x="18" y="48" font-size="12" fill="#14532d">• Keeping width at 32" (centered on 41") leaves 4.5" on each side so the sit/stand desk moves freely.</text>
+      <text x="18" y="68" font-size="12" fill="#14532d">• Clipping the front corners at 45° aligns the left face parallel to your desktop edge — looks built-in!</text>
+
+      <rect x="0" y="98" width="682" height="92" rx="8" fill="#fffbeb" stroke="#fde68a" stroke-width="1.5"/>
+      <text x="18" y="124" font-size="14" font-weight="bold" fill="#92400e">✓ Uses Your Fine Plywood Offcuts (Two-Tone Walnut + Birch)</text>
+      <text x="18" y="146" font-size="12" fill="#78350f">• 3/4" Walnut offcut (~29"×24"): Ideal for slatted sliding doors, front edge strips, or floating shelves.</text>
+      <text x="18" y="166" font-size="12" fill="#78350f">• 3/4" &amp; 1/2" Birch offcuts: Dividers, French cleats, &amp; internal ribs; 1/4" Birch makes a false cable-hide back.</text>
+      <text x="18" y="182" font-size="11" font-style="italic" fill="#92400e">  (Plus 1 extra 2'×4' sheet of 3/4" Birch or Walnut if building full 68" tall Option A.)</text>
+
+      <rect x="0" y="204" width="682" height="84" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+      <text x="18" y="230" font-size="14" font-weight="bold" fill="#1e40af">✓ Tailored to Your Tech &amp; Books</text>
+      <text x="18" y="252" font-size="12" fill="#1e3a8a">• Ventilated slatted tech bay at 32"–42" height: better Wi-Fi signal, hides blinking LEDs &amp; power strip.</text>
+      <text x="18" y="272" font-size="12" fill="#1e3a8a">• Dedicated 13" tall shelf for spiral piano sheet music &amp; Chapman + 10.5" shelves for Knuth &amp; LotR.</text>
+
+      <rect x="0" y="302" width="682" height="76" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+      <text x="18" y="327" font-size="13" font-weight="bold" fill="#0f172a">How to Choose Among the 3 Visual Options Below:</text>
+      <text x="18" y="348" font-size="12" fill="#334155">• Want the Corsair PC tower out from under the desk? → Go with Option A (Floor Tower).</text>
+      <text x="18" y="366" font-size="12" fill="#334155">• Want the floor open &amp; a lighter look using mostly leftover wood? → Option B (Credenza) or Option C (Shelves).</text>
+    </g>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- BOTTOM PANEL: SIDE-BY-SIDE FRONT ELEVATIONS (A, B, C)     -->
+  <!-- ========================================================= -->
+  <g transform="translate(20, 576)">
+    <rect x="0" y="0" width="1460" height="384" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardShadow)"/>
+    <rect x="0" y="0" width="1460" height="36" rx="10" fill="#0f172a"/>
+    <rect x="0" y="24" width="1460" height="12" fill="#0f172a"/>
+    <text x="20" y="24" font-size="14" font-weight="bold" fill="#ffffff">3. FRONT ELEVATION COMPARISON ON THE 41" WALL (Scale: 1" = 4 px)</text>
+
+    <!-- ==================== OPTION A ==================== -->
+    <g transform="translate(70, 52)">
+      <text x="140" y="16" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">OPTION A: Floor-Standing Tower</text>
+      <text x="140" y="32" font-size="11" fill="#475569" text-anchor="middle">(32" W × 68" H — Holds Corsair PC + Tech + Books)</text>
+
+      <!-- 41" Wall backdrop (164px wide x 285px tall, floor at y=315) -->
+      <rect x="58" y="40" width="164" height="275" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="38" y1="315" x2="242" y2="315" stroke="#334155" stroke-width="2.5"/>
+
+      <!-- Desk height reference line (30" = 120px above floor -> y=195) -->
+      <line x1="42" y1="195" x2="238" y2="195" stroke="#0284c7" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="40" y="192" font-size="9" font-weight="bold" fill="#0284c7" text-anchor="end">30" Desk</text>
+
+      <!-- Bookcase Carcass: 32" W (128px -> x=76..204), 68" H (272px -> y=43..315) -->
+      <rect x="76" y="43" width="128" height="272" fill="#fef3c7" stroke="#78350f" stroke-width="2"/>
+      <!-- Recessed Walnut Plinth (3" = 12px) -->
+      <rect x="82" y="303" width="116" height="12" fill="#4e2e16"/>
+
+      <!-- Bottom Open Bay (y=223..303, 20" clear): Corsair PC + Cubby -->
+      <rect x="82" y="223" width="116" height="80" fill="#1e293b" fill-opacity="0.12"/>
+      <rect x="88" y="231" width="38" height="72" rx="2" fill="#1e293b"/>
+      <text x="107" y="270" font-size="8" font-weight="bold" fill="#38bdf8" text-anchor="middle">PC</text>
+      <line x1="140" y1="223" x2="140" y2="303" stroke="#b45309" stroke-width="3"/>
+      <text x="169" y="267" font-size="9" fill="#78350f" text-anchor="middle">Open Bay</text>
+
+      <!-- Tech Tier (y=179..220, 10.5" clear): Sliding Walnut Slats -->
+      <rect x="76" y="220" width="128" height="4" fill="#543217"/>
+      <rect x="80" y="179" width="120" height="41" fill="#6e4324"/>
+      <!-- Vertical slats -->
+      <g stroke="#3d220e" stroke-width="2">
+        <line x1="88" y1="181" x2="88" y2="218"/><line x1="96" y1="181" x2="96" y2="218"/>
+        <line x1="104" y1="181" x2="104" y2="218"/><line x1="112" y1="181" x2="112" y2="218"/>
+        <line x1="120" y1="181" x2="120" y2="218"/><line x1="128" y1="181" x2="128" y2="218"/>
+        <line x1="136" y1="181" x2="136" y2="218"/><line x1="144" y1="181" x2="144" y2="218"/>
+        <line x1="152" y1="181" x2="152" y2="218"/><line x1="160" y1="181" x2="160" y2="218"/>
+        <line x1="168" y1="181" x2="168" y2="218"/><line x1="176" y1="181" x2="176" y2="218"/>
+        <line x1="184" y1="181" x2="184" y2="218"/><line x1="192" y1="181" x2="192" y2="218"/>
+      </g>
+      <rect x="102" y="191" width="76" height="16" rx="3" fill="#0f172a" fill-opacity="0.8"/>
+      <text x="140" y="202" font-size="8.5" font-weight="bold" fill="#fde68a" text-anchor="middle">Sliding Slats (Tech)</text>
+
+      <!-- Tall Book Shelf (13" = 52px -> y=124..176) -->
+      <rect x="76" y="176" width="128" height="4" fill="#543217"/>
+      <text x="140" y="155" font-size="9.5" font-weight="bold" fill="#78350f" text-anchor="middle">13" Music &amp; Tall Books</text>
+
+      <!-- Mid Book Shelf (10.5" = 42px -> y=80..122) -->
+      <rect x="76" y="122" width="128" height="4" fill="#543217"/>
+      <text x="140" y="105" font-size="9.5" font-weight="bold" fill="#78350f" text-anchor="middle">10.5" Hardcovers</text>
+
+      <!-- Top Book Shelf (9" = 36px -> y=43..79) -->
+      <rect x="76" y="79" width="128" height="4" fill="#543217"/>
+      <rect x="74" y="43" width="132" height="5" fill="#543217"/>
+      <text x="140" y="66" font-size="9.5" font-weight="bold" fill="#78350f" text-anchor="middle">Books + Gopher</text>
+    </g>
+
+    <!-- ==================== OPTION B ==================== -->
+    <g transform="translate(560, 52)">
+      <text x="140" y="16" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">OPTION B: Floating Slatted Credenza</text>
+      <text x="140" y="32" font-size="11" fill="#475569" text-anchor="middle">(31" W, Mounted 33"–68" H — Dog Bed Stays Under)</text>
+
+      <!-- 41" Wall backdrop -->
+      <rect x="58" y="40" width="164" height="275" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="38" y1="315" x2="242" y2="315" stroke="#334155" stroke-width="2.5"/>
+      <line x1="42" y1="195" x2="238" y2="195" stroke="#0284c7" stroke-width="1" stroke-dasharray="4,3"/>
+
+      <!-- Slim walnut cable chase down center -->
+      <rect x="135" y="183" width="10" height="132" fill="#6e4324"/>
+
+      <!-- Dog bed on floor underneath -->
+      <rect x="78" y="283" width="124" height="32" rx="8" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+      <text x="140" y="303" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">Dog Bed Stays Here</text>
+
+      <!-- Floating Unit: y=43..183 (35" tall total, starts at 33" off floor) -->
+      <rect x="78" y="43" width="124" height="140" fill="#fef3c7" stroke="#543217" stroke-width="2.5"/>
+      <!-- Bottom Tech Cabinet w/ Sliding Slats (y=138..183) -->
+      <rect x="81" y="138" width="118" height="43" fill="#6e4324"/>
+      <g stroke="#3d220e" stroke-width="2">
+        <line x1="90" y1="140" x2="90" y2="179"/><line x1="98" y1="140" x2="98" y2="179"/>
+        <line x1="106" y1="140" x2="106" y2="179"/><line x1="114" y1="140" x2="114" y2="179"/>
+        <line x1="122" y1="140" x2="122" y2="179"/><line x1="130" y1="140" x2="130" y2="179"/>
+        <line x1="138" y1="140" x2="138" y2="179"/><line x1="146" y1="140" x2="146" y2="179"/>
+        <line x1="154" y1="140" x2="154" y2="179"/><line x1="162" y1="140" x2="162" y2="179"/>
+        <line x1="170" y1="140" x2="170" y2="179"/><line x1="178" y1="140" x2="178" y2="179"/>
+        <line x1="188" y1="140" x2="188" y2="179"/>
+      </g>
+      <rect x="96" y="151" width="88" height="16" rx="3" fill="#0f172a" fill-opacity="0.8"/>
+      <text x="140" y="162" font-size="8.5" font-weight="bold" fill="#fde68a" text-anchor="middle">Mini PC + Router Inside</text>
+
+      <!-- Two Open Book Tiers Above -->
+      <rect x="78" y="135" width="124" height="4" fill="#543217"/>
+      <text x="140" y="114" font-size="9.5" font-weight="bold" fill="#78350f" text-anchor="middle">13" Tall Books / Music</text>
+      <rect x="78" y="84" width="124" height="4" fill="#543217"/>
+      <rect x="76" y="43" width="128" height="5" fill="#543217"/>
+      <text x="140" y="68" font-size="9.5" font-weight="bold" fill="#78350f" text-anchor="middle">10" Books + Gopher</text>
+    </g>
+
+    <!-- ==================== OPTION C ==================== -->
+    <g transform="translate(1050, 52)">
+      <text x="140" y="16" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">OPTION C: Thick Floating Shelves</text>
+      <text x="140" y="32" font-size="11" fill="#475569" text-anchor="middle">(32" W Hollow-Box Walnut + Slat Cable Spine)</text>
+
+      <!-- 41" Wall backdrop -->
+      <rect x="58" y="40" width="164" height="275" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="38" y1="315" x2="242" y2="315" stroke="#334155" stroke-width="2.5"/>
+      <line x1="42" y1="195" x2="238" y2="195" stroke="#0284c7" stroke-width="1" stroke-dasharray="4,3"/>
+
+      <!-- Vertical Birch/Walnut Slat Spine (hides cables, ties shelves together) -->
+      <rect x="112" y="55" width="56" height="230" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+      <g stroke="#6e4324" stroke-width="2.5">
+        <line x1="120" y1="56" x2="120" y2="284"/>
+        <line x1="130" y1="56" x2="130" y2="284"/>
+        <line x1="140" y1="56" x2="140" y2="284"/>
+        <line x1="150" y1="56" x2="150" y2="284"/>
+        <line x1="160" y1="56" x2="160" y2="284"/>
+      </g>
+
+      <!-- Dog bed on floor -->
+      <rect x="78" y="283" width="124" height="32" rx="8" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+      <text x="140" y="303" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">Dog Bed Stays Here</text>
+
+      <!-- 3 Thick 1.75" Walnut Floating Shelves -->
+      <rect x="76" y="176" width="128" height="8" rx="1.5" fill="#543217"/>
+      <rect x="92" y="160" width="36" height="16" rx="2" fill="#1e293b"/>
+      <rect x="152" y="156" width="26" height="20" rx="3" fill="#e2e8f0" stroke="#475569" stroke-width="1"/>
+      <rect x="64" y="187" width="152" height="14" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="140" y="197" font-size="9" font-weight="bold" fill="#0f172a" text-anchor="middle">Mini PC + Router on Bottom Shelf</text>
+
+      <rect x="76" y="120" width="128" height="8" rx="1.5" fill="#543217"/>
+      <rect x="66" y="103" width="148" height="14" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="140" y="113" font-size="9" font-weight="bold" fill="#543217" text-anchor="middle">Music &amp; Books (w/ Bookends)</text>
+
+      <rect x="76" y="68" width="128" height="8" rx="1.5" fill="#543217"/>
+      <rect x="74" y="51" width="132" height="14" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+      <text x="140" y="61" font-size="9" font-weight="bold" fill="#543217" text-anchor="middle">Top Shelf Books + Gopher</text>
+    </g>
+  </g>
+</svg>

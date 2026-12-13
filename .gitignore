@@ -1,3 +1,4 @@
+kindle/squashfs-root
 *.gcode
 *.blend1
 __pycache__/
